@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chambers | Dr. Ayesha Karim, Consultant Neurologist</title>
+  <meta name="description" content="Chamber addresses, weekly hours and video consultation details for Dr. Ayesha Karim in Dhaka and Sylhet." /><meta name="theme-color" content="#082425" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body data-page="chambers" class="bg-cream font-sans text-ink-soft antialiased selection:bg-mint selection:text-pine">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-mint focus:px-4 focus:py-2 focus:font-bold focus:text-pine">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="relative isolate overflow-hidden bg-hero-gradient pb-20 pt-40 text-white sm:pb-28 sm:pt-52">
+      <div aria-hidden="true" class="absolute inset-0 -z-10 overflow-hidden">
+        <img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" data-parallax="0.15" class="absolute -right-[25%] -top-1/4 h-[160%] w-auto max-w-none opacity-40"/>
+        <span data-parallax="-0.1" class="absolute -bottom-[0.18em] left-0 block select-none whitespace-nowrap font-serif text-[16vw] leading-none text-transparent [-webkit-text-stroke:1px_rgba(107,227,179,0.22)]">Chambers</span>
+      </div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Chambers</p>
+        <h1 class="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl" data-reveal="up">Find a chamber <em class="font-medium italic text-mint">near you</em></h1>
+        <p class="mt-6 max-w-xl text-lg text-mist" data-reveal="up" data-delay="120">Three chambers across Dhaka and Sylhet, plus video consultations on Fridays.</p>
+        <div class="mt-9" data-reveal="up" data-delay="220"><a href="appointment.html" data-magnetic class="inline-flex items-center justify-center gap-2 bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-pine">Book Appointment</a></div>
+      </div>
+    </section>
+
+    <section class="bg-cream py-20 sm:py-28" aria-labelledby="locations-h">
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <h2 id="locations-h" class="max-w-2xl font-serif text-4xl font-medium leading-[1.08] tracking-tight text-ink sm:text-5xl" data-reveal="up">Choose where to <em class="font-medium italic text-forest">be seen</em></h2>
+        <div class="mt-12 grid gap-8 lg:grid-cols-12">
+          <div class="order-first lg:order-last lg:col-span-5">
+            <div class="lg:sticky lg:top-28" data-reveal="up" data-delay="100">
+              <div id="map" class="relative h-72 overflow-hidden border border-ink/10 bg-white shadow-card sm:h-96 lg:h-[34rem]">
+                <iframe id="map-frame" src="about:blank" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of the selected chamber" class="h-full w-full border-0"></iframe>
+                <div id="map-online" hidden class="absolute inset-0 flex-col justify-center overflow-y-auto bg-pine [&:not([hidden])]:flex p-6 text-white sm:p-10">
+                  <p class="text-xs font-bold uppercase tracking-[0.2em] text-mint">Video consultation</p>
+                  <h3 class="mt-3 font-serif text-3xl font-medium">See the doctor from <em class="font-medium italic text-mint">home</em></h3>
+                  <ol class="mt-6 space-y-4 text-sm text-mist">
+                    <li class="flex gap-4 border-t border-white/10 pt-4"><span class="mt-2 h-2 w-2 shrink-0 bg-mint" aria-hidden="true"></span><span>Book a Friday slot between 8:00 PM and 10:00 PM.</span></li>
+                    <li class="flex gap-4 border-t border-white/10 pt-4"><span class="mt-2 h-2 w-2 shrink-0 bg-mint" aria-hidden="true"></span><span>Receive your private video link by SMS and email.</span></li>
+                    <li class="flex gap-4 border-t border-white/10 pt-4"><span class="mt-2 h-2 w-2 shrink-0 bg-mint" aria-hidden="true"></span><span>Join from a phone or laptop with your reports at hand.</span></li>
+                  </ol>
+                  <a href="appointment.html?chamber=online" class="mt-8 inline-flex items-center justify-center gap-2 self-start bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-pine">Book a video visit</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div id="chamber-list" class="space-y-4 lg:col-span-7" data-stagger="90">
+            <p class="border border-ink/10 bg-white p-6 text-sm">Chamber details are loading. If this message stays, call <a href="tel:+8801811402300" class="font-bold text-forest underline underline-offset-4">+880 1811-402300</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative isolate overflow-hidden bg-band-gradient py-20 text-white sm:py-28" aria-labelledby="schedule-h">
+      <div aria-hidden="true" class="absolute inset-0 -z-10"><img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" loading="lazy" decoding="async" data-parallax="0.12" class="absolute -left-1/4 -top-1/4 h-[150%] w-auto max-w-none opacity-30"/></div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <h2 id="schedule-h" class="max-w-2xl font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl" data-reveal="up">Weekly schedule and <em class="font-medium italic text-mint">fees</em></h2>
+        <div class="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-12">
+          <div class="min-w-0 bg-cream p-5 text-ink shadow-lift sm:p-8 lg:col-span-7" data-reveal="up">
+            <div class="overflow-x-auto"><table class="w-full min-w-[40rem] border-collapse text-left text-sm"><caption class="sr-only">Weekly chamber hours by day</caption><thead id="sched-head"></thead><tbody id="sched-body"></tbody></table></div>
+            <p class="mt-5 text-xs text-ink-soft">Physical chambers are closed on Fridays. Video consultations run on Fridays only.</p>
+          </div>
+          <div class="lg:col-span-5" data-reveal="up" data-delay="120">
+            <dl class="text-sm">
+              <div class="flex justify-between gap-4 border-t border-white/10 py-4"><dt class="text-mist">New patient</dt><dd class="font-serif text-xl text-white">৳ 1,200</dd></div>
+              <div class="flex justify-between gap-4 border-t border-white/10 py-4"><dt class="text-mist">Follow-up within 30 days</dt><dd class="font-serif text-xl text-white">৳ 700</dd></div>
+              <div class="flex justify-between gap-4 border-t border-white/10 py-4"><dt class="text-mist">Report review</dt><dd class="font-serif text-xl text-white">৳ 500</dd></div>
+              <div class="flex justify-between gap-4 border-t border-white/10 py-4"><dt class="text-mist">Video consultation</dt><dd class="font-serif text-xl text-white">৳ 1,000</dd></div>
+              <div class="flex justify-between gap-4 border-t border-white/10 py-4"><dt class="text-mist">EEG</dt><dd class="font-serif text-xl text-white">৳ 2,000</dd></div>
+              <div class="flex justify-between gap-4 border-y border-white/10 py-4"><dt class="text-mist">NCS/EMG</dt><dd class="font-serif text-xl text-white">৳ 4,000</dd></div>
+            </dl>
+            <p class="mt-6 text-sm text-mist">Pay at the chamber. Nothing is charged online.</p>
+            <ul class="mt-4 flex flex-wrap gap-2"><li class="inline-block border border-mint/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-mint">Cash</li><li class="inline-block border border-mint/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-mint">bKash</li><li class="inline-block border border-mint/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-mint">Nagad</li><li class="inline-block border border-mint/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.12em] text-mint">Card</li></ul>
+            <a href="appointment.html" class="mt-8 inline-flex items-center justify-center gap-2 bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-pine">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/pages/chambers.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Laptop showing a video call window with a heartbeat line">
+<path d="M150 130h340a10 10 0 0110 10v200a10 10 0 01-10 10H150a10 10 0 01-10-10V140a10 10 0 0110-10Z" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M90 370h460l-24 34H114Z" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M270 382h100" stroke="#3E9D8C" stroke-width="2.5" stroke-opacity=".7"/>
+<path d="M160 150h320v180H160Z" stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".5"/>
+<g stroke="#6BE3B3" stroke-width="3"><circle cx="270" cy="218" r="26"/><path d="M222 310c0-34 22-52 48-52s48 18 48 52"/></g>
+<rect x="372" y="164" width="96" height="70" stroke="#6BE3B3" stroke-width="2.5"/>
+<circle cx="420" cy="192" r="12" stroke="#6BE3B3" stroke-width="2"/><path d="M394 226c0-14 12-22 26-22s26 8 26 22" stroke="#6BE3B3" stroke-width="2"/>
+<path d="M172 340h60l8-14 10 28 10-24 8 10h52l8-12 10 22 8-10h90" stroke="#6BE3B3" stroke-width="3"/>
+<g stroke="#6BE3B3" stroke-width="2.5"><circle cx="176" cy="166" r="3" fill="#6BE3B3"/><circle cx="190" cy="166" r="3"/><circle cx="204" cy="166" r="3"/></g>
+<g stroke="#6BE3B3" stroke-width="2.5" stroke-opacity=".6"><path d="M520 120c18 14 28 34 28 56M542 100c28 22 44 52 44 82"/><path d="M120 120c-18 14-28 34-28 56M98 100c-28 22-44 52-44 82"/></g>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 60h40M60 60v40M580 440h-40M580 440v-40" stroke-opacity=".6"/></g>
+</svg>

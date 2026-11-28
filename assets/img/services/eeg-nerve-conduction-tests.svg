@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Head with an electrode cap and recording traces running to the right">
+<path d="M120 330V300C98 280 90 250 98 220 108 160 160 120 210 120s100 40 108 100c4 30-6 60-22 80v30" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M120 330h176" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M104 220c14-60 62-96 110-96s96 36 106 96" stroke="#3E9D8C" stroke-width="2" stroke-opacity=".7"/>
+<path d="M160 134c-12 30-16 60-12 90M214 122v100M268 134c12 30 16 60 12 90M110 190h200M118 160h192" stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".7"/>
+<g fill="#082425" stroke="#6BE3B3" stroke-width="2.5"><circle cx="160" cy="134" r="8"/><circle cx="214" cy="122" r="8"/><circle cx="268" cy="134" r="8"/><circle cx="148" cy="190" r="8"/><circle cx="214" cy="190" r="8"/><circle cx="280" cy="190" r="8"/><circle cx="128" cy="226" r="7"/><circle cx="300" cy="226" r="7"/></g>
+<g stroke="#6BE3B3" stroke-width="2" stroke-opacity=".8"><path d="M268 134c60-30 120-46 172-46M280 190c50-6 100-20 160-20M300 226c40 20 90 28 140 28"/></g>
+<g stroke="#3E9D8C" stroke-width="1.2" stroke-opacity=".4"><path d="M440 80h140M440 150h140M440 220h140M440 290h140M440 360h140"/></g>
+<path d="M440 100h14l6-14 8 30 8-26 6 10h22l8-12 8 24 8-12h24" stroke="#6BE3B3" stroke-width="3"/>
+<path d="M440 170h20l6 10 8-18 8 22 8-14h24l6-8 8 16h46" stroke="#6BE3B3" stroke-width="3" stroke-opacity=".85"/>
+<path d="M440 240h30l6-24 8 44 8-36 6 16h22l8-10 8 20h44" stroke="#6BE3B3" stroke-width="3" stroke-opacity=".7"/>
+<path d="M440 310h20l8-8 6 16 8-18 8 12h30l6-8 8 14h46" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M440 380h60l6-20 6 34 8-24 6 10h48" stroke="#3E9D8C" stroke-width="3" stroke-opacity=".8"/>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 60h40M60 60v40M580 440h-40M580 440v-40" stroke-opacity=".6"/></g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Blood vessel and clock illustrating stroke response time">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17494A"/><stop offset="0.55" stop-color="#0B292A"/><stop offset="1" stop-color="#082425"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.45" r="0.55"><stop offset="0" stop-color="#3E9D8C" stop-opacity="0.35"/><stop offset="1" stop-color="#3E9D8C" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="800" height="500" fill="url(#bg)"/>
+<rect width="800" height="500" fill="url(#glow)"/>
+<g stroke="#B8D2D1" stroke-opacity="0.07" stroke-width="1"><path d="M100 0V500"/><path d="M200 0V500"/><path d="M300 0V500"/><path d="M400 0V500"/><path d="M500 0V500"/><path d="M600 0V500"/><path d="M700 0V500"/><path d="M0 100H800"/><path d="M0 200H800"/><path d="M0 300H800"/><path d="M0 400H800"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#3E9D8C" stroke-width="2" stroke-opacity="0.9">
+<path d="M40 215H300C330 215 345 205 360 190C378 172 392 172 410 190"/>
+<path d="M40 295H300C330 295 345 305 360 320C378 338 392 338 410 320"/>
+<path d="M410 190C440 160 480 158 520 158"/><path d="M410 320C440 350 480 352 520 352"/>
+</g>
+<g stroke="#6BE3B3" stroke-width="2.5" stroke-opacity=".8"><path d="M118 238c14 10 28 0 42 0s28 10 42 0 28-10 42 0"/><path d="M118 272c14-10 28 0 42 0s28 10 42 0 28-10 42 0"/></g>
+<g stroke="#6BE3B3" stroke-width="3"><path d="M312 228v54M326 224v62M340 230v50"/></g>
+<path d="M355 255H560" stroke="#6BE3B3" stroke-width="2" stroke-dasharray="3 9" stroke-opacity=".5"/>
+<g stroke="#6BE3B3" stroke-width="2.5"><circle cx="610" cy="250" r="105"/><circle cx="610" cy="250" r="88" stroke="#3E9D8C" stroke-width="1.5"/><path d="M610.0 154.0L610.0 170.0"/><path d="M658.0 166.9L654.0 173.8"/><path d="M693.1 202.0L686.2 206.0"/><path d="M706.0 250.0L690.0 250.0"/><path d="M693.1 298.0L686.2 294.0"/><path d="M658.0 333.1L654.0 326.2"/><path d="M610.0 346.0L610.0 330.0"/><path d="M562.0 333.1L566.0 326.2"/><path d="M526.9 298.0L533.8 294.0"/><path d="M514.0 250.0L530.0 250.0"/><path d="M526.9 202.0L533.8 206.0"/><path d="M562.0 166.9L566.0 173.8"/>
+<path d="M610 250V182"/><path d="M610 250L658 276" stroke-width="3"/></g>
+<circle cx="610" cy="250" r="5" fill="#6BE3B3" stroke="none"/>
+<g stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".55"><path d="M470 420A140 140 0 0 0 610 440"/><path d="M60 100H210M60 116H150"/></g>
+</g>
+</svg>

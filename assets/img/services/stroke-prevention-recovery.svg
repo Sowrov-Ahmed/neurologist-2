@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Brain outline with a highlighted blood vessel and a pulse line">
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 60h40M60 60v40M580 60h-40M580 60v40M60 420h40M60 420v-40M580 420h-40M580 420v-40" stroke-opacity=".6"/></g>
+<path d="M240 270C200 265 182 232 200 204 190 170 222 140 256 148 272 118 322 112 344 134 376 114 424 134 424 172 456 184 466 228 444 254 456 286 424 312 392 300 380 328 336 338 314 316 292 338 252 326 246 300 222 300 212 282 240 270Z" stroke="#3E9D8C" stroke-width="2.5"/>
+<g stroke="#3E9D8C" stroke-width="2" stroke-opacity=".7"><path d="M256 148c-6 22 6 38 24 44M344 134c-8 22 4 40 24 46M214 232c22-4 38 6 42 24M398 182c-18 6-30 20-30 38M430 262c-24-4-40 8-44 28M300 316c4-24 18-36 38-38"/></g>
+<path d="M312 120c-4 40 8 70 -8 110 -10 26 6 52 22 84" stroke="#6BE3B3" stroke-width="5"/>
+<path d="M304 230c-30 6-52 24-62 46M304 230c34-4 58 8 78 30M316 170c24-6 44-24 56-44" stroke="#6BE3B3" stroke-width="3" stroke-opacity=".85"/>
+<circle cx="304" cy="230" r="9" fill="#082425" stroke="#6BE3B3" stroke-width="3"/>
+<circle cx="304" cy="230" r="22" stroke="#6BE3B3" stroke-width="1.5" stroke-opacity=".5"/>
+<circle cx="304" cy="230" r="38" stroke="#6BE3B3" stroke-width="1" stroke-opacity=".3"/>
+<path d="M60 392h120l16-30 24 60 22-84 22 64 14-10h66l22-20 18 20h256" stroke="#6BE3B3" stroke-width="3" transform="translate(0 0) scale(1 1)" stroke-dasharray="0"/>
+<g stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".6"><path d="M60 392H20M580 392h40"/></g>
+</svg>

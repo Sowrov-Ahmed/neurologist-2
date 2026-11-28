@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Nerve fibre with signal dots travelling along it and branching endings">
+<path d="M40 250c60 0 70-60 130-60s70 100 130 100 70-120 130-120 70 70 130 70" stroke="#3E9D8C" stroke-width="30" stroke-opacity=".25"/>
+<path d="M40 250c60 0 70-60 130-60s70 100 130 100 70-120 130-120 70 70 130 70" stroke="#3E9D8C" stroke-width="3"/>
+<path d="M40 224c60 0 70-60 130-60s70 100 130 100 70-120 130-120 70 70 130 70M40 276c60 0 70-60 130-60s70 100 130 100 70-120 130-120 70 70 130 70" stroke="#3E9D8C" stroke-width="2" stroke-opacity=".7"/>
+<path d="M40 250c60 0 70-60 130-60s70 100 130 100 70-120 130-120 70 70 130 70" stroke="#6BE3B3" stroke-width="2.5" stroke-dasharray="3 28"/>
+<g fill="#6BE3B3"><circle cx="84" cy="240" r="6"/><circle cx="160" cy="190" r="5"/><circle cx="236" cy="262" r="6"/><circle cx="332" cy="274" r="5"/><circle cx="410" cy="178" r="6"/><circle cx="504" cy="214" r="5"/></g>
+<g stroke="#6BE3B3" stroke-width="2" stroke-opacity=".6"><circle cx="84" cy="240" r="14"/><circle cx="410" cy="178" r="14"/></g>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M560 250l30-30M560 250l34 6M560 250l24 34M590 220l22-8M590 220l8-24M594 256l24 6M584 284l18 18" /></g>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M40 250l-24-26M40 250l-28 14M16 224l-10-14M12 264l-10 10"/></g>
+<g stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".5"><path d="M60 400h520M60 120h520"/></g>
+<g stroke="#6BE3B3" stroke-width="2.5" stroke-opacity=".8"><path d="M200 370l8-12 8 20 8-12M360 370l8-12 8 20 8-12M480 370l8-12 8 20 8-12"/></g>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 60h40M60 60v40M580 60h-40M580 60v40" stroke-opacity=".6"/></g>
+</svg>

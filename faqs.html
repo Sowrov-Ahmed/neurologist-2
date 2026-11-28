@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FAQs | Dr. Ayesha Karim, Consultant Neurologist</title>
+  <meta name="description" content="Answers on booking, fees, tests, reports, conditions and privacy at Dr. Ayesha Karim's neurology chambers." /><meta name="theme-color" content="#082425" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body data-page="faqs" class="bg-cream font-sans text-ink-soft antialiased selection:bg-mint selection:text-pine">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-mint focus:px-4 focus:py-2 focus:font-bold focus:text-pine">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <!-- HERO WITH SEARCH -->
+    <section class="relative isolate overflow-hidden bg-pine bg-hero-gradient pb-20 pt-40 text-white sm:pb-28 sm:pt-52">
+      <div aria-hidden="true" class="absolute inset-0 -z-10">
+        <img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" data-parallax="0.15" class="absolute -right-[25%] -top-1/4 h-[160%] w-auto max-w-none opacity-40" />
+        <span data-parallax="-0.1" class="absolute -bottom-6 right-4 block whitespace-nowrap font-serif text-[20vw] font-medium leading-none text-transparent [-webkit-text-stroke:1px_rgba(107,227,179,0.22)]">Answers</span>
+      </div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">FAQs</p>
+        <h1 class="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[1.02] tracking-tight text-white sm:text-6xl lg:text-7xl" data-reveal="up">Clear answers, <em class="font-medium italic text-mint">before you ask</em></h1>
+        <p class="mt-6 max-w-xl text-lg text-mist" data-reveal="up" data-delay="120">Booking, fees, tests and privacy, explained in plain words.</p>
+        <form id="faq-search-form" role="search" class="mt-10 max-w-xl" data-reveal="up" data-delay="200">
+          <label for="faq-search" class="sr-only">Search questions</label>
+          <div class="relative">
+            <svg class="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-forest" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+            <input id="faq-search" type="search" autocomplete="off" placeholder="Search, for example “reports” or “payment”" class="min-h-[52px] w-full border border-white/20 bg-white py-3.5 pl-12 pr-12 text-base text-ink placeholder:text-ink-soft/70 transition focus:border-mint focus:outline-none focus:ring-2 focus:ring-mint" />
+            <button id="faq-clear" type="button" hidden aria-label="Clear search" class="absolute right-1 top-1/2 h-11 w-11 -translate-y-1/2 place-items-center [&:not([hidden])]:grid text-forest hover:text-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest"><svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- CATEGORIES + ACCORDIONS -->
+    <section class="relative bg-cream py-16 sm:py-24">
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <div class="grid grid-cols-1 gap-10 lg:grid-cols-[16rem_minmax(0,1fr)] lg:gap-16">
+          <aside class="min-w-0 self-start lg:sticky lg:top-28" aria-label="Question categories">
+            <p class="mb-3 hidden text-xs font-bold uppercase tracking-[0.2em] text-forest lg:block">Categories</p>
+            <div id="faq-cats" class="-mx-5 flex overflow-x-auto border-b border-ink/10 px-5 lg:mx-0 lg:flex-col lg:overflow-visible lg:border-b-0 lg:border-l lg:px-0">
+              <button type="button" data-cat="All" aria-pressed="true" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-forest px-4 py-3 text-left text-sm font-bold text-forest transition focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">All</button>
+              <button type="button" data-cat="Booking" aria-pressed="false" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-transparent px-4 py-3 text-left text-sm font-semibold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">Booking</button>
+              <button type="button" data-cat="Visits &amp; Fees" aria-pressed="false" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-transparent px-4 py-3 text-left text-sm font-semibold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">Visits &amp; Fees</button>
+              <button type="button" data-cat="Tests &amp; Reports" aria-pressed="false" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-transparent px-4 py-3 text-left text-sm font-semibold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">Tests &amp; Reports</button>
+              <button type="button" data-cat="Conditions" aria-pressed="false" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-transparent px-4 py-3 text-left text-sm font-semibold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">Conditions</button>
+              <button type="button" data-cat="Privacy" aria-pressed="false" class="min-h-[44px] shrink-0 whitespace-nowrap border-b-2 border-transparent px-4 py-3 text-left text-sm font-semibold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest lg:-ml-px lg:border-b-0 lg:border-l-2">Privacy</button>
+            </div>
+          </aside>
+
+          <div class="min-w-0">
+            <p id="faq-count" role="status" aria-live="polite" class="text-sm font-bold text-forest"></p>
+            <div id="faq-list" class="mt-4 border-b border-ink/10"></div>
+            <div id="faq-empty" class="hidden border border-ink/10 bg-white p-8 text-ink" tabindex="-1">
+              <h2 class="font-serif text-2xl font-medium text-ink">No question matches that</h2>
+              <p class="mt-2 text-base leading-relaxed text-ink-soft">Try a shorter word, or send us your question and we will reply within one working day.</p>
+              <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+                <button id="faq-reset" type="button" class="inline-flex min-h-[48px] items-center justify-center border border-ink/25 px-6 py-3 text-sm font-bold text-ink transition hover:border-forest hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2">Show all questions</button>
+                <a href="contact.html" class="inline-flex min-h-[48px] items-center justify-center bg-forest px-6 py-3 text-sm font-bold text-white transition hover:bg-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2">Ask us directly</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STILL HAVE A QUESTION: photo band -->
+    <section class="relative isolate overflow-hidden bg-pine py-24 text-white sm:py-32">
+      <div aria-hidden="true" class="absolute inset-0 -z-10 bg-pine">
+        <img src="assets/img/doctor/consult-wide.webp" alt="" width="1376" height="768" loading="lazy" decoding="async" data-parallax="0.18" class="absolute inset-x-0 -top-[20%] h-[140%] w-full object-cover" />
+        <div class="absolute inset-0 bg-veil-dark max-lg:bg-pine/75"></div>
+      </div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <div class="max-w-xl">
+          <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Talk to us</p>
+          <h2 class="mt-5 font-serif text-4xl font-medium leading-[1.08] tracking-tight text-white sm:text-5xl" data-reveal="up">Still have <em class="font-medium italic text-mint">a question?</em></h2>
+          <p class="mt-5 text-lg text-mist" data-reveal="up" data-delay="120">Write to the clinic team or book a visit. We reply within one working day.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row" data-reveal="up" data-delay="200">
+            <a href="contact.html" class="inline-flex min-h-[48px] items-center justify-center gap-2 bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2">Contact us</a>
+            <a href="appointment.html" class="inline-flex min-h-[48px] items-center justify-center gap-2 border border-white/35 px-7 py-4 text-sm font-bold text-white transition duration-300 hover:border-mint hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2">Book Appointment</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/pages/faqs.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Journal | Dr. Ayesha Karim, Consultant Neurologist</title>
+  <meta name="description" content="Plain-English articles on stroke, headache, epilepsy, sleep, tremor and memory from Dr. Ayesha Karim, Consultant Neurologist in Dhaka." /><meta name="theme-color" content="#082425" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body data-page="blog" class="bg-cream font-sans text-ink-soft antialiased selection:bg-mint selection:text-pine">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-mint focus:px-4 focus:py-2 focus:font-bold focus:text-pine">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="relative isolate overflow-hidden bg-hero-gradient pb-20 pt-40 text-white sm:pb-28 sm:pt-52">
+      <div aria-hidden="true" class="absolute inset-0 -z-10">
+        <img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" data-parallax="0.15" class="absolute -right-[25%] -top-1/4 h-[160%] w-auto max-w-none opacity-40" />
+        <p data-parallax="-0.1" class="pointer-events-none absolute -bottom-8 left-4 select-none font-serif text-[22vw] leading-none text-transparent [-webkit-text-stroke:1px_rgba(107,227,179,0.22)] lg:left-10">Journal</p>
+      </div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Journal</p>
+        <h1 class="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl" data-reveal="up">Brain health, <em class="font-medium italic text-mint">explained plainly</em></h1>
+        <p class="mt-6 max-w-xl text-lg text-mist" data-reveal="up" data-delay="120">Short, careful articles from Dr. Ayesha Karim on the signs, causes and care of common neurological conditions.</p>
+      </div>
+    </section>
+
+    <!-- Newest article -->
+    <section id="featured" class="bg-cream py-20 sm:py-28" aria-label="Newest article">
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <div id="featured-mount" class="grid items-center gap-10 lg:grid-cols-12 lg:gap-14" aria-live="polite"></div>
+        <noscript><p class="text-ink-soft">Enable JavaScript to browse the journal, or read <a class="font-bold text-forest underline underline-offset-4" href="blog-details.html?post=know-the-signs-of-stroke">Know the Signs of Stroke: Act in Minutes</a>.</p></noscript>
+      </div>
+    </section>
+
+    <!-- Filter + list -->
+    <section class="bg-white py-20 sm:py-28" aria-labelledby="all-articles">
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <div class="flex flex-col gap-6 border-b border-ink/10 lg:flex-row lg:items-end lg:justify-between" data-reveal="up">
+          <div>
+            <h2 id="all-articles" class="font-serif text-4xl font-medium leading-[1.08] tracking-tight text-ink sm:text-5xl">All <em class="font-medium italic text-forest">articles</em></h2>
+            <div id="tabs" role="group" aria-label="Filter by topic" class="-mx-5 mt-8 flex gap-7 overflow-x-auto px-5 lg:mx-0 lg:px-0">
+              <button type="button" data-filter="All" aria-pressed="true" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">All<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Stroke" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Stroke<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Headache" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Headache<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Epilepsy" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Epilepsy<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Lifestyle" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Lifestyle<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Movement" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Movement<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+              <button type="button" data-filter="Memory" aria-pressed="false" class="group relative shrink-0 py-4 text-sm font-bold text-ink-soft transition hover:text-forest focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-sea aria-pressed:text-forest">Memory<span class="absolute inset-x-0 bottom-0 h-0.5 origin-left scale-x-0 bg-forest transition duration-500 ease-out group-hover:scale-x-100 group-aria-pressed:scale-x-100"></span></button>
+            </div>
+          </div>
+          <div class="pb-4 lg:w-80">
+            <label for="post-search" class="sr-only">Search articles</label>
+            <div class="relative">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-soft" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+              <input id="post-search" type="search" autocomplete="off" placeholder="Search articles" class="w-full border border-ink/20 bg-white py-3.5 pl-11 pr-4 text-sm text-ink placeholder:text-ink-soft/70 transition focus:border-forest focus:outline-none focus:ring-2 focus:ring-sea/40" />
+            </div>
+          </div>
+        </div>
+        <p id="result-count" class="mt-5 text-xs font-bold uppercase tracking-[0.14em] text-ink-soft" role="status" aria-live="polite"></p>
+        <div id="post-list" class="mt-2"></div>
+        <div id="post-empty" class="hidden border-t border-ink/10 py-16" role="status">
+          <h3 class="font-serif text-3xl font-medium text-ink">No articles match your search</h3>
+          <p class="mt-3 max-w-md text-base text-ink-soft">Try a different word, or clear the filters to see every article.</p>
+          <button id="clear-filters" type="button" class="mt-6 inline-flex items-center justify-center gap-2 border border-ink/25 px-7 py-4 text-sm font-bold text-ink transition duration-300 hover:border-forest hover:bg-forest hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-forest focus-visible:ring-offset-2">Clear filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="relative isolate overflow-hidden bg-band-gradient py-20 text-white sm:py-28" aria-labelledby="news-title">
+      <div aria-hidden="true" class="absolute inset-0 -z-10">
+        <img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" loading="lazy" data-parallax="0.12" class="absolute -left-[20%] -top-1/3 h-[170%] w-auto max-w-none opacity-25" />
+      </div>
+      <div class="mx-auto grid max-w-page gap-12 px-5 lg:grid-cols-12 lg:items-end lg:px-10">
+        <div class="lg:col-span-6">
+          <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Newsletter</p>
+          <h2 id="news-title" class="mt-5 font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl" data-reveal="up">Brain health notes, <em class="font-medium italic text-mint">once a month</em></h2>
+          <p class="mt-5 max-w-md text-lg text-mist" data-reveal="up" data-delay="100">One clear article and one practical tip in your inbox. No advertising, and you can leave at any time.</p>
+        </div>
+        <div class="lg:col-span-5 lg:col-start-8" data-reveal="up" data-delay="160">
+          <form id="news-form" novalidate class="border border-white/10 bg-forest/40 p-6 sm:p-8">
+            <label for="news-email" class="mb-2 block text-xs font-bold uppercase tracking-[0.14em] text-mint">Email address</label>
+            <div class="flex flex-col gap-3 sm:flex-row">
+              <input id="news-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="you@example.com" aria-describedby="news-error" class="min-h-[48px] w-full border border-white/25 bg-pine/60 px-4 py-3.5 text-sm text-white placeholder:text-mist/70 transition focus:border-mint focus:outline-none focus:ring-2 focus:ring-mint/40" />
+              <button id="news-btn" type="submit" class="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2 focus-visible:ring-offset-forest disabled:opacity-70">Subscribe</button>
+            </div>
+            <p id="news-error" class="mt-2 min-h-[1.25rem] text-xs font-semibold text-red-300" aria-live="polite"></p>
+            <p class="mt-1 text-xs text-mist">Information only. This is not medical advice and cannot replace a consultation.</p>
+          </form>
+          <div id="news-success" class="hidden border border-mint/40 bg-forest/40 p-6 sm:p-8" role="status" aria-live="polite" tabindex="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" class="h-8 w-8 text-mint" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.8 2.8L16.5 9.5"/></svg>
+            <h3 class="mt-4 font-serif text-2xl font-medium">You are subscribed</h3>
+            <p id="news-success-text" class="mt-2 text-sm text-mist">Your first note arrives next month.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/data/blog-data.js" defer></script>
+  <script src="assets/js/pages/blog.js" defer></script>
+</body>
+</html>

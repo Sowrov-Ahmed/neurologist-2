@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="EEG waveform running over a brain outline">
+<g stroke="#3E9D8C" stroke-width="1" stroke-opacity=".35"><path d="M60 120h520M60 200h520M60 280h520M60 360h520M120 90v300M240 90v300M360 90v300M480 90v300"/></g>
+<path d="M240 270C200 265 182 232 200 204 190 170 222 140 256 148 272 118 322 112 344 134 376 114 424 134 424 172 456 184 466 228 444 254 456 286 424 312 392 300 380 328 336 338 314 316 292 338 252 326 246 300 222 300 212 282 240 270Z" stroke="#3E9D8C" stroke-width="2.5"/>
+<path d="M256 148c-6 22 6 38 24 44M344 134c-8 22 4 40 24 46M398 182c-18 6-30 20-30 38M300 316c4-24 18-36 38-38" stroke="#3E9D8C" stroke-width="2" stroke-opacity=".6"/>
+<path d="M40 240h60l10-14 12 28 10-20h36l8-12 10 16 8-8h40l10-36 12 84 14-110 14 150 14-130 12 90 10-48h36l10-12 10 20 12-10h60l8-16 10 24 8-8h120" stroke="#6BE3B3" stroke-width="3.5"/>
+<g stroke="#6BE3B3" stroke-width="2" stroke-opacity=".5"><path d="M40 400h70l8-10 8 18 8-12h60l8-8 8 14 8-6h50l8-12 8 20 8-8h70l6-8 8 14 8-6h90"/></g>
+<circle cx="338" cy="264" r="6" fill="#082425" stroke="#6BE3B3" stroke-width="2.5"/>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M40 90h30M40 90v30M600 90h-30M600 90v30" stroke-opacity=".6"/></g>
+</svg>

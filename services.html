@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Services | Dr. Ayesha Karim, Consultant Neurologist</title>
+  <meta name="description" content="Stroke, epilepsy, migraine, movement, memory and nerve care, plus EEG, NCS/EMG and video consultations with Dr. Ayesha Karim." /><meta name="theme-color" content="#082425" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/brand/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+</head>
+<body data-page="services" class="bg-cream font-sans text-ink-soft antialiased selection:bg-mint selection:text-pine">
+  <a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:bg-mint focus:px-4 focus:py-2 focus:font-bold focus:text-pine">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+
+    <section class="relative isolate overflow-hidden bg-hero-gradient pb-20 pt-40 text-white sm:pb-28 sm:pt-52">
+      <div aria-hidden="true" class="absolute inset-0 -z-10">
+        <img src="assets/img/brand/contours-mint.svg" alt="" width="1600" height="1000" data-parallax="0.15" class="absolute -right-[25%] -top-1/4 h-[160%] w-auto max-w-none opacity-40" />
+        <span data-parallax="-0.1" class="absolute -bottom-6 left-0 block whitespace-nowrap font-serif text-[16vw] leading-none text-transparent [-webkit-text-stroke:1px_rgba(107,227,179,0.22)]">Services</span>
+      </div>
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Services</p>
+        <h1 class="mt-5 max-w-3xl font-serif text-5xl font-medium leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl" data-reveal="up">Specialist care for every <em class="font-medium italic text-mint">nerve and neuron</em></h1>
+        <p class="mt-6 max-w-xl text-lg text-mist" data-reveal="up" data-delay="120">Eight focused services, from stroke and epilepsy to in-chamber testing and video consultations.</p>
+      </div>
+    </section>
+
+    <section class="bg-cream py-20 sm:py-28" aria-labelledby="svc-heading">
+      <div class="mx-auto max-w-page px-5 lg:px-10">
+        <h2 id="svc-heading" class="sr-only">All services</h2>
+        <div class="flex flex-col gap-6 border-b border-ink/10 pb-6 lg:flex-row lg:items-end lg:justify-between" data-reveal="up">
+          <div class="-mx-5 overflow-x-auto px-5 lg:mx-0 lg:overflow-visible lg:px-0" role="tablist" aria-label="Filter services by area">
+            <div id="svc-tabs" class="flex min-w-max gap-7"></div>
+          </div>
+          <div class="w-full lg:w-72">
+            <label for="svc-search" class="mb-2 block text-xs font-bold uppercase tracking-[0.14em] text-forest">Search services</label>
+            <div class="relative">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" class="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-ink-soft" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+              <input id="svc-search" type="search" autocomplete="off" placeholder="Stroke, tremor, EEG" class="w-full border border-ink/20 bg-white py-3.5 pl-11 pr-4 text-sm text-ink placeholder:text-ink-soft/70 transition focus:border-forest focus:outline-none focus:ring-2 focus:ring-sea/40" />
+            </div>
+          </div>
+        </div>
+        <p id="svc-status" class="mt-5 text-sm text-ink-soft" aria-live="polite"></p>
+        <div id="svc-grid" class="mt-4 grid gap-x-14 md:grid-cols-2"></div>
+        <div id="svc-empty" class="hidden border border-ink/10 bg-white px-6 py-14 text-center shadow-card">
+          <p class="font-serif text-2xl font-medium text-ink">No service matches that search.</p>
+          <p class="mx-auto mt-3 max-w-md text-base text-ink-soft">Try a shorter word, or choose All to see every service.</p>
+          <button id="svc-reset" type="button" class="mt-6 inline-flex items-center justify-center gap-2 bg-forest px-7 py-4 text-sm font-bold text-white transition duration-300 hover:bg-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2">Show all services</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative isolate overflow-hidden py-20 text-white sm:py-28" aria-labelledby="fees-heading">
+      <div aria-hidden="true" class="absolute inset-0 -z-10">
+        <img src="assets/img/doctor/clinic-wide.webp" alt="" width="1376" height="768" loading="lazy" decoding="async" data-parallax="0.18" class="absolute inset-x-0 -top-[20%] h-[140%] w-full object-cover" />
+        <div class="absolute inset-0 bg-veil-dark max-lg:bg-pine/75"></div>
+      </div>
+      <div class="mx-auto grid max-w-page gap-12 px-5 lg:grid-cols-12 lg:items-center lg:px-10">
+        <div class="lg:col-span-6">
+          <p class="inline-flex items-center gap-3 text-xs font-bold uppercase tracking-[0.22em] text-mint before:h-2 before:w-2 before:bg-mint before:content-['']">Fees</p>
+          <h2 id="fees-heading" class="mt-5 font-serif text-4xl font-medium leading-[1.08] tracking-tight sm:text-5xl" data-reveal="up">Clear fees, <em class="font-medium italic text-mint">paid at the chamber</em></h2>
+          <p class="mt-5 max-w-md text-lg text-mist" data-reveal="up" data-delay="100">Pay by cash, bKash, Nagad or card at the chamber. Nothing is charged online.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row" data-reveal="up" data-delay="180">
+            <a href="appointment.html" class="inline-flex items-center justify-center gap-2 bg-mint px-7 py-4 text-sm font-bold text-pine transition duration-300 hover:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2">Book Appointment</a>
+            <a href="contact.html" class="inline-flex items-center justify-center gap-2 border border-white/35 px-7 py-4 text-sm font-bold text-white transition duration-300 hover:border-mint hover:text-mint focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-mint focus-visible:ring-offset-2">Not sure which service?</a>
+          </div>
+        </div>
+        <div class="lg:col-span-5 lg:col-start-8" data-reveal="up" data-delay="120">
+          <div class="border border-white/10 bg-pine p-6 sm:p-8">
+            <h3 class="text-xs font-bold uppercase tracking-[0.2em] text-mint">Consultation and test fees</h3>
+            <dl class="mt-5 divide-y divide-white/10">
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">New patient</dt><dd class="font-serif text-2xl font-medium text-white">৳ 1,200</dd></div>
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">Follow-up within 30 days</dt><dd class="font-serif text-2xl font-medium text-white">৳ 700</dd></div>
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">Report review</dt><dd class="font-serif text-2xl font-medium text-white">৳ 500</dd></div>
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">Video consultation</dt><dd class="font-serif text-2xl font-medium text-white">৳ 1,000</dd></div>
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">EEG</dt><dd class="font-serif text-2xl font-medium text-white">৳ 2,000</dd></div>
+              <div class="flex items-baseline justify-between gap-4 py-3.5"><dt class="text-base text-mist">NCS/EMG</dt><dd class="font-serif text-2xl font-medium text-white">৳ 4,000</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/core.js" defer></script>
+  <script src="assets/js/components.js" defer></script>
+  <script src="assets/js/data/services-data.js" defer></script>
+  <script src="assets/js/pages/services.js" defer></script>
+</body>
+</html>

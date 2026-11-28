@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Brain formed from connected nodes, sparse on the left and dense on the right">
+<g stroke="#3E9D8C" stroke-width="2.5" stroke-opacity=".55"><path d="M240 270C200 265 182 232 200 204 190 170 222 140 256 148 272 118 322 112 344 134 376 114 424 134 424 172 456 184 466 228 444 254 456 286 424 312 392 300 380 328 336 338 314 316 292 338 252 326 246 300 222 300 212 282 240 270Z"/></g>
+<g stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".55"><path d="M214 240L246 200M246 200L286 232M222 284L262 300M262 300L286 232"/></g>
+<g stroke="#6BE3B3" stroke-width="1.8" stroke-opacity=".75"><path d="M286 232L322 180M322 180L350 226M286 232L350 226M322 180L366 160M350 226L392 200M350 226L376 276M392 200L366 160M392 200L430 222M376 276L430 222M376 276L330 310M330 310L286 232M330 310L350 226M366 160L322 180M430 222L420 262M420 262L376 276M392 200L420 262"/></g>
+<g stroke="#6BE3B3" stroke-width="2.2" stroke-opacity=".9"><path d="M300 262L350 226M300 262L330 310M300 262L286 232M322 180L300 262M366 240L350 226M366 240L392 200M366 240L376 276M366 240L330 310"/></g>
+<g fill="#082425" stroke="#3E9D8C" stroke-width="2"><circle cx="214" cy="240" r="4"/><circle cx="246" cy="200" r="4"/><circle cx="222" cy="284" r="4"/><circle cx="262" cy="300" r="4"/></g>
+<g fill="#082425" stroke="#6BE3B3" stroke-width="2.5"><circle cx="286" cy="232" r="5"/><circle cx="322" cy="180" r="5"/><circle cx="350" cy="226" r="6"/><circle cx="366" cy="160" r="5"/><circle cx="392" cy="200" r="6"/><circle cx="376" cy="276" r="6"/><circle cx="430" cy="222" r="5"/><circle cx="330" cy="310" r="5"/><circle cx="420" cy="262" r="5"/><circle cx="300" cy="262" r="5"/><circle cx="366" cy="240" r="6"/></g>
+<g fill="#6BE3B3"><circle cx="350" cy="226" r="2.5"/><circle cx="392" cy="200" r="2.5"/><circle cx="366" cy="240" r="2.5"/></g>
+<g stroke="#3E9D8C" stroke-width="1.5" stroke-opacity=".7"><path d="M120 400h400M120 400v-8M200 400v-8M280 400v-8M360 400v-8M440 400v-8M520 400v-8"/></g>
+<g stroke="#6BE3B3" stroke-width="3"><path d="M120 372h60" stroke-opacity=".3"/><path d="M200 372h100" stroke-opacity=".6"/><path d="M300 372h220"/></g>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 80h40M60 80v40M580 80h-40M580 80v40" stroke-opacity=".6"/></g>
+</svg>

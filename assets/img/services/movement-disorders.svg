@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" width="640" height="480" fill="none" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Open hand with a tremor wave behind it">
+<g stroke="#6BE3B3" stroke-width="3"><path d="M40 160c20-24 40 24 60 0s40 24 60 0 40 24 60 0M40 200c20-18 40 18 60 0s40 18 60 0 40 18 60 0" stroke-opacity=".9"/></g>
+<g stroke="#3E9D8C" stroke-width="1.8" stroke-opacity=".6"><path d="M40 240c20-12 40 12 60 0s40 12 60 0 40 12 60 0"/><path d="M40 120c20-30 40 30 60 0s40 30 60 0 40 30 60 0"/></g>
+<path d="M330 400V330L296 290C288 280 286 266 296 258c10-8 22-4 30 4L350 296V160c0-12 8-20 20-20s20 8 20 20v110V132c0-12 8-20 20-20s20 8 20 20v138V150c0-12 8-20 20-20s20 8 20 20v128V196c0-12 8-20 20-20s20 8 20 20v122c0 40-18 62-44 74v28" stroke="#3E9D8C" stroke-width="3"/>
+<g stroke="#6BE3B3" stroke-width="2.5" stroke-opacity=".7"><path d="M350 130c-8 8-8 20 0 28M330 120c-12 14-12 34 0 48M470 108c8 8 8 20 0 28M488 98c12 14 12 34 0 48"/></g>
+<path d="M330 400h156" stroke="#3E9D8C" stroke-width="3"/>
+<g stroke="#3E9D8C" stroke-width="2"><path d="M60 410h40M60 410v-40M580 80h-40M580 80v40M60 80h40M60 80v40" stroke-opacity=".6"/></g>
+<path d="M60 350h60l10-14 12 28 10-20h60" stroke="#6BE3B3" stroke-width="2.5" stroke-opacity=".7"/>
+</svg>
